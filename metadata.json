@@ -1,0 +1,6 @@
+{
+  "name": "Evasive Action",
+  "description": "A stylish cyberpunk stealth-action game concept featuring high-mobility parkour, Eam collections, tactical smart-forging, and a decentralized Solana-integrated marketplace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
